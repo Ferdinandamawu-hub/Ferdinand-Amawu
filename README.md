@@ -1,0 +1,2 @@
+# Ferdinand-Amawu
+GLOBLA BINARY
